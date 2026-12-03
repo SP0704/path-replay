@@ -1,4 +1,4 @@
-# Local Vector Replay
+# 循迹 · PathReplay
 
 在本机把 PNG 或 JPEG 描摹成 SVG，按需输出可编辑 PPTX，或在 Adobe Illustrator 中用光标逐段描轮廓。Illustrator 回放从白板开始，全部轮廓完成后才统一上色，最后保存可编辑的 AI 文件。
 
